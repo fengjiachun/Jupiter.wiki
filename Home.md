@@ -17,6 +17,7 @@ Jupiter是一款性能还不错的, 轻量级的分布式服务框架
 - 链路跟踪: 链路最前端会生成全局唯一的traceId, 后边需要业务代码埋点, 和业务代码之间通过ThreadLocal透传traceId
 - 调用超时设置支持两种粒度: provider级别和方法级别
 - [飞行中调试-flightexec](https://github.com/fengjiachun/Jupiter/wiki/Flightexec) 
+- 支持通过spring配置方式集成
 
 ##用户指南
 - 基本介绍
@@ -30,5 +31,5 @@ Jupiter是一款性能还不错的, 轻量级的分布式服务框架
 - [性能测试](https://github.com/fengjiachun/Jupiter/wiki/Benchmark)
 - 版本变更
     + v1.0 服务不能单独指定或切换序列化/反序列化的方式, 这不太合理
-    + v1.1 为了同时支持多种序列化方式, 协议头发生变更, Sign(一个byte)的高地址4位用来标记序列化/反序列化方式, 低地址4位意义不变(暂时没有机器做性能测试和疲劳测试了, 相比v1.0可能不够稳定)
+    + v1.1 为了同时支持多种序列化方式, [协议头](https://github.com/fengjiachun/Jupiter/wiki/Transport)发生变更, Sign(一个byte)的高地址4位用来标记序列化/反序列化方式, 低地址4位仍然用来表示消息类型
 
