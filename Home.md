@@ -20,7 +20,7 @@ Jupiter是一款性能还不错的, 轻量级的分布式服务框架
 
 ##用户指南
 - 基本介绍
-    + 架构概述
+    + [架构概述](https://github.com/fengjiachun/Jupiter/wiki/Architecture)
 - 使用Jupiter
 - 配置说明
 - 性能测试
