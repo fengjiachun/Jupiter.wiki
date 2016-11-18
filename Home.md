@@ -1,5 +1,3 @@
-#Welcome to the Jupiter wiki!
-
 ##概述
 Jupiter是一款性能还不错的, 轻量级的分布式服务框架
 
