@@ -19,4 +19,8 @@ Jupiter是一款性能还不错的, 轻量级的分布式服务框架
 - [飞行中调试-flightexec](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-flightexec/src/main/java/org/jupiter/flight/exec/package-info.java) 
 
 ##用户指南
-待完善...
+- 基本介绍
+    + 架构概述
+- 使用Jupiter
+- 配置说明
+- 性能测试
