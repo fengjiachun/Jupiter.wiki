@@ -25,4 +25,5 @@ Jupiter是一款性能还不错的, 轻量级的分布式服务框架
     + [Option参数](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-transport/src/main/java/org/jupiter/transport/JOption.java)
 - 使用Jupiter
 - 配置说明
+    + [属性清单](https://github.com/fengjiachun/Jupiter/wiki/Config)
 - [性能测试](https://github.com/fengjiachun/Jupiter/wiki/Benchmark)
