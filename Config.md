@@ -19,10 +19,10 @@
 | jupiter.io.decoder.max.body.size                                  | Client/Server可接收的最大消息体大小(默认5M), 超过限制直接断开连接
 | jupiter.io.decoder.composite.buf                                  | 消息解码是否使用CompositeByteBuf(netty选项)以减少内存拷贝, 默认不使用(索引计算复杂度高, 可能有较大开销)
 | jupiter.rpc.invoke.timeout                                        | 远程调用默认超时时间(3000毫秒)
-| jupiter.load-balancer.warm-up                                     | 一个服务发布后的默认预热时间(10分钟)
-| jupiter.load-balancer.weight                                      | Load balancer 默认权重(50), 建议最大100
-| jupiter.suggest.connection.count                                  | Client对Server默认的建议连接数(cpu cores)
-| jupiter.future.non_blocking_hash                                  | InvokeFuture是否使用Cliff Click的NonBlockingHashMap, 默认不使用
+| jupiter.rpc.load-balancer.warm-up                                 | 一个服务发布后的默认预热时间(10分钟)
+| jupiter.rpc.load-balancer.weight                                  | Load balancer 默认权重(50), 建议最大100
+| jupiter.rpc.suggest.connection.count                              | Client对Server默认的建议连接数(cpu cores)
+| jupiter.rpc.future.non_blocking_hash                              | InvokeFuture是否使用Cliff Click的NonBlockingHashMap, 默认不使用
 | jupiter.metric.csv.reporter                                       | 是否启用Metrics csv reporter, 默认不启用而是打印在日志里面
 | jupiter.metric.csv.reporter.directory                             | 如果启用Metrics csv, csv的文件路径
 | jupiter.metric.report.period                                      | Metrics 执行周期, 默认15分钟
