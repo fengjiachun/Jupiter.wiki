@@ -90,7 +90,7 @@
 >     }
 
 ####结合Spring使用示例:
-1. Server端配置:
+1. [Server端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-provider.xml):
 
 >     <!-- netty的网络层实现(单例就好) -->
 >     <bean id="nettyTcpAcceptor" class="org.jupiter.transport.netty.JNettyTcpAcceptor">
@@ -102,7 +102,7 @@
 >         <!-- 注册中心地址, 逗号分隔 -->
 >         <property name="registryServerAddresses" value="127.0.0.1:20001" />
 >     </bean>
-
+>
 >     <!-- provider -->
 >     <bean id="serviceTest" class="org.jupiter.example.ServiceTestImpl" />
 >     <bean class="org.jupiter.spring.support.JupiterSpringProviderBean">
@@ -110,11 +110,11 @@
 >         <property name="providerImpl" ref="serviceTest" />
 >     </bean>
 
-2. Client配置
+2. [Client配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-consumer.xml):
 
 >     <!-- netty的网络层实现(单例就好) -->
 >     <bean id="nettyTcpConnector" class="org.jupiter.transport.netty.JNettyTcpConnector" />
-
+>
 >     <bean id="connectorWrapper" class="org.jupiter.spring.support.JupiterSpringConnector">
 >         <property name="connector" ref="nettyTcpConnector" />
 >         <!-- 注册中心地址, 逗号分隔 -->
@@ -129,5 +129,6 @@
 >         <!--or-->
 >         <!--<property name="serializerType" value="hessian" />-->
 >     </bean>
+[Server/Client代码示例](https://github.com/fengjiachun/Jupiter/tree/master/jupiter-example/src/main/java/org/jupiter/example/spring)
 
-- [更多示例代码](https://github.com/fengjiachun/Jupiter/tree/master/jupiter-example/src/main/java/org/jupiter/example)
+####[更多示例代码](https://github.com/fengjiachun/Jupiter/tree/master/jupiter-example/src/main/java/org/jupiter/example)
