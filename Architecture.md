@@ -30,3 +30,6 @@
 
 #####Consumer
 服务消费者, Client端会在启动时向Registry发送要订阅的服务列表, 当所订阅服务发生变更时Registry会将信息推动到Client端.
+
+#####Monitor
+Server(Provider)与Registry(默认实现, 不包括ZK)内置Monitor监控模块, 通过telnet查看监控信息.
