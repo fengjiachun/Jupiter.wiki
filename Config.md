@@ -22,13 +22,13 @@
 | jupiter.rpc.load-balancer.warm-up                                 | 一个服务发布后的默认预热时间(10分钟)
 | jupiter.rpc.load-balancer.weight                                  | Load balancer 默认权重(50), 建议最大100
 | jupiter.rpc.suggest.connection.count                              | Client对Server默认的建议连接数(cpu cores)
-| jupiter.rpc.future.non_blocking_hash                              | InvokeFuture是否使用Cliff Click的NonBlockingHashMap, 默认不使用
 | jupiter.metric.csv.reporter                                       | 是否启用Metrics csv reporter, 默认不启用而是打印在日志里面
 | jupiter.metric.csv.reporter.directory                             | 如果启用Metrics csv, csv的文件路径
 | jupiter.metric.report.period                                      | Metrics 执行周期, 默认15分钟
 | jupiter.tracing.needed                                            | Tracing是否开启(链路跟踪), 默认开启
 | jupiter.registry.zookeeper.sessionTimeoutMs                       | ZK session timeout, 默认60 * 1000毫秒
 | jupiter.registry.zookeeper.connectionTimeoutMs                    | ZK连接超时设置, 默认15 * 1000毫秒
+| jupiter.use.non_blocking_hash                                     | 是否使用Cliff Click的NonBlockingHashMap, 默认不使用
 | jupiter.local.address                                             | 本地IP地址, 默认值为InetAddress.getLocalHost()或者是本机网卡中第一个有效IP
 
 
