@@ -28,7 +28,7 @@
 | jupiter.tracing.needed                                            | Tracing是否开启(链路跟踪), 默认开启
 | jupiter.registry.zookeeper.sessionTimeoutMs                       | ZK session timeout, 默认60 * 1000毫秒
 | jupiter.registry.zookeeper.connectionTimeoutMs                    | ZK连接超时设置, 默认15 * 1000毫秒
-| jupiter.use.non_blocking_hash                                     | 是否使用Cliff Click的NonBlockingHashMap, 默认不使用
+| jupiter.use.non_blocking_hash                                     | 是否使用Cliff Click的NonBlockingHashMap代替ConsurrentHashMap, 默认不使用
 | jupiter.local.address                                             | 本地IP地址, 默认值为InetAddress.getLocalHost()或者是本机网卡中第一个有效IP
 
 
