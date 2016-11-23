@@ -90,8 +90,8 @@
 >     }
 
 ####结合Spring使用示例:
-1.[Server端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-provider.xml):
-
+1. [Server端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-provider.xml):
+>
 >     <!-- netty的网络层实现(单例就好) -->
 >     <bean id="nettyTcpAcceptor" class="org.jupiter.transport.netty.JNettyTcpAcceptor">
 >         <constructor-arg index="0" value="18090" />
@@ -110,8 +110,8 @@
 >         <property name="providerImpl" ref="serviceTest" />
 >     </bean>
 
-2.[Client端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-consumer.xml):
-
+2. [Client端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-consumer.xml):
+>
 >     <!-- netty的网络层实现(单例就好) -->
 >     <bean id="nettyTcpConnector" class="org.jupiter.transport.netty.JNettyTcpConnector" />
 >
