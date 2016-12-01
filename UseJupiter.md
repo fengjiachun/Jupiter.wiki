@@ -6,18 +6,18 @@
 
 ####简单调用示例:
 1. 创建服务接口:
->     @ServiceProvider(group = "test", version = "1.0.0.daily")
+>     @ServiceProvider(name = "serviceTest", group = "test")
 >     public interface ServiceTest {
 >         String sayHelloString();
 >     }
 >
-> ServiceProvider:
+> @ServiceProvider:
 >    - 每个服务接口必须通过此注解来指定服务信息
->        + value: 服务名称(选填, 默认名称为interface.getSimpleName())
+>        + name: 服务名称(选填, 默认名称为interface.getSimpleName())
 >        + group: 服务组别(选填, 默认组别为'Jupiter')
->        + version: 服务版本号(选填, 默认版本号为'1.0.0')
 
 2. 创建服务实现:
+>     @ServiceProviderImpl(version = "1.0.0")
 >     public class ServiceTestImpl implements ServiceTest {
 >
 >         @Override
@@ -25,6 +25,10 @@
 >             return "Hello jupiter";
 >         }
 >     }
+>
+> @ServiceProviderImpl:
+>    - 每个服务实现必须通过此注解来指定服务版本信息
+>        + version: 服务版本号(选填, 默认版本号为'1.0.0')
 
 3. 启动默认的注册中心:
 >     public class HelloJupiterRegistryServer {
@@ -32,11 +36,7 @@
 >         public static void main(String[] args) {
 >             // 注册中心
 >             RegistryServer registryServer = RegistryServer.Default.createRegistryServer(20001, 1);
->             // 监控服务
->             MonitorServer monitor = new MonitorServer(19998);
 >             try {
->                 monitor.setRegistryMonitor(registryServer);
->                 monitor.start();
 >                 registryServer.startRegistryServer();
 >             } catch (InterruptedException e) {
 >                 e.printStackTrace();
@@ -49,9 +49,6 @@
 >
 >         public static void main(String[] args) throws Exception {
 >             JServer server = new DefaultServer().acceptor(new JNettyTcpAcceptor(18090));
->             MonitorServer monitor = new MonitorServer();
->             // 启动监控模块
->             monitor.start();
 >             // provider
 >             ServiceTestImpl service = new ServiceTestImpl();
 >             // 本地注册
