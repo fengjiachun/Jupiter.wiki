@@ -20,7 +20,8 @@
 | jupiter.io.decoder.composite.buf                                  | 消息解码是否使用CompositeByteBuf(netty选项)以减少内存拷贝, 默认不使用(索引计算复杂度高, 可能有较大开销)
 | jupiter.rpc.invoke.timeout                                        | 远程调用默认超时时间(3000毫秒)
 | jupiter.rpc.load-balancer.warm-up                                 | 一个服务发布后的默认预热时间(10分钟)
-| jupiter.rpc.load-balancer.weight                                  | Load balancer 默认权重(50), 建议最大100
+| jupiter.rpc.load-balancer.default.weight                          | Load balancer 默认权重
+| jupiter.rpc.load-balancer.max.weight                              | Load balancer 最大权重
 | jupiter.rpc.suggest.connection.count                              | Client对Server默认的建议连接数(cpu cores)
 | jupiter.metric.csv.reporter                                       | 是否启用Metrics csv reporter, 默认不启用而是打印在日志里面
 | jupiter.metric.csv.reporter.directory                             | 如果启用Metrics csv, csv的文件路径
