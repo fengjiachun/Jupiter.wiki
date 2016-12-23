@@ -13,7 +13,7 @@
 >
 > @ServiceProvider:
 >    - 每个服务接口必须通过此注解来指定服务信息
->        + name: 服务名称(选填, 默认名称为interface.getSimpleName())
+>        + name: 服务名称(选填, 默认名称为接口全限定名称)
 >        + group: 服务组别(选填, 默认组别为'Jupiter')
 
 2. 创建服务实现:
