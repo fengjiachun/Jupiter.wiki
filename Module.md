@@ -9,6 +9,7 @@
 - **jupiter-serialization** `序列化/反序列化 API`
     + **jupiter-serialization-hessian** `Hessian序列化/反序列化实现`
     + **jupiter-serialization-protostuff** `Protostuff序列化/反序列化实现`
+    + **jupiter-serialization-kryo** `Kryo序列化/反序列化实现`
 - **jupiter-spring-support** `Spring支持`
 - **jupiter-transport** `网络传输层 API`
     + **jupiter-transport-netty** `网络传输层的Netty实现`
