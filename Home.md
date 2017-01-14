@@ -6,7 +6,7 @@ Jupiter是一款性能还不错的, 轻量级的分布式服务框架
 - 支持单播和广播
 - 支持泛化调用
 - 支持udt
-- 同时支持多种序列化/反序列化方式(目前集成了protostuff, hessian, kryo, java)
+- 同时支持多种序列化/反序列化方式(目前支持protostuff, hessian, kryo 以及java原生的序列化/反序列化方式)
 - 服务发布/订阅: 基于SPI并可扩展, 提供默认注册中心实现(建议仅用于测试环境), 也支持zookeeper, 支持线上调整已有服务(通过[flightexec](https://github.com/fengjiachun/Jupiter/wiki/Flightexec))
 - 软负载均衡: 框架内目前支持[加权轮训](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-rpc/src/main/java/org/jupiter/rpc/load/balance/RoundRobinLoadBalancer.java)和[加权随机](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-rpc/src/main/java/org/jupiter/rpc/load/balance/RandomLoadBalancer.java), 并且loadbalancer可指定到服务粒度
 - 同步/异步调用均支持集群容错(Failover/Fail-safe/Fail-fast)
