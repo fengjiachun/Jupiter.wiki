@@ -8,6 +8,7 @@
 - **jupiter-rpc** 远程调用部分
 - **jupiter-serialization** `序列化/反序列化 API`
     + **jupiter-serialization-hessian** `Hessian序列化/反序列化实现`
+    + **jupiter-serialization-java** `Java序列化/反序列化实现`
     + **jupiter-serialization-protostuff** `Protostuff序列化/反序列化实现`
     + **jupiter-serialization-kryo** `Kryo序列化/反序列化实现`
 - **jupiter-spring-support** `Spring支持`
