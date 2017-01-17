@@ -6,15 +6,15 @@
 
 ####简单调用示例:
 1. 创建服务接口:
->     @ServiceProvider(name = "serviceTest", group = "test")
+>     @ServiceProvider(group = "test", name = "serviceTest")
 >     public interface ServiceTest {
 >         String sayHelloString();
 >     }
 >
 > @ServiceProvider:
 >    - 每个服务接口必须通过此注解来指定服务信息
->        + name: 服务名称(选填, 默认名称为接口全限定名称)
 >        + group: 服务组别(选填, 默认组别为'Jupiter')
+>        + name: 服务名称(选填, 默认名称为接口全限定名称)
 
 2. 创建服务实现:
 >     @ServiceProviderImpl(version = "1.0.0")
@@ -48,7 +48,7 @@
 >     public class HelloJupiterServer {
 >
 >         public static void main(String[] args) throws Exception {
->             JServer server = new DefaultServer().acceptor(new JNettyTcpAcceptor(18090));
+>             JServer server = new DefaultServer().withAcceptor(new JNettyTcpAcceptor(18090));
 >             // provider
 >             ServiceTestImpl service = new ServiceTestImpl();
 >             // 本地注册
@@ -68,7 +68,7 @@
 >     public class HelloJupiterClient {
 >
 >         public static void main(String[] args) {
->             JClient client = new DefaultClient().connector(new JNettyTcpConnector());
+>             JClient client = new DefaultClient().withConnector(new JNettyTcpConnector());
 >             // 连接RegistryServer
 >             client.connectToRegistryServer("127.0.0.1:20001");
 >             // 自动管理可用连接
