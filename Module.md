@@ -3,7 +3,7 @@
 - **jupiter-flightexec** `飞行中调试`
 - **jupiter-monitor** `监控模块`
 - **jupiter-registry** `服务注册/发现`
-    + **jupiter-registry-api** `服务注册/发现的 API`
+    + **jupiter-registry-api** `服务注册/发现 API`
     + **jupiter-registry-default** `服务注册/发现的默认实现`
     + **jupiter-registry-zookeeper** `服务注册/发现的Zookeeper实现`
 - **jupiter-rpc** 远程调用部分
