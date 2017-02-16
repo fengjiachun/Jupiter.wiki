@@ -113,7 +113,7 @@
 > 选择2: 使用[zookeeper](https://zookeeper.apache.org/doc/trunk/zookeeperStarted.html)作为注册中心:
 >
 >     默认注册中心只建议在测试环境使用, 线上建议使用zookeeper实现
->     在server和client中配置jupiter-registry-zookeeper依赖并去除jupiter-registry-default依赖
+>     在server和client中配置jupiter-registry-zookeeper依赖并去除jupiter-registry-default依赖即可, 无需其他改动
 >
 >     <dependency>
 >         <groupId>org.jupiter-rpc</groupId>
