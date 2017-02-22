@@ -5,50 +5,53 @@
 + 依赖管理工具: Maven3.x版本
 
 ####Maven依赖:
+    <properties>
+        <jupiter.version>1.2.2</jupiter.version>
+    </properties>
 
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-rpc</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <!-- 传输层 -->
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-transport-netty</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <!-- 序列化/反序列化, 可选择只其中依赖一种或者同时依赖多种 -->
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-serialization-hessian</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-serialization-java</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-serialization-kryo</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-serialization-protostuff</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <!-- 注册中心, jupiter-registry-zookeeper/jupiter-registry-default二选一 -->
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-registry-default</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <!-- 集成Spring支持, 如不集成Spring可不依赖 -->
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-spring-support</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <dependency>
        <groupId>org.springframework</groupId>
@@ -59,13 +62,13 @@
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-monitor</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
     <!-- flightexec(可选) -->
     <dependency>
        <groupId>org.jupiter-rpc</groupId>
        <artifactId>jupiter-flightexec</artifactId>
-       <version>1.2.1</version>
+       <version>${jupiter.version}</version>
     </dependency>
 
 ####简单调用示例:
@@ -76,7 +79,7 @@
 >     }
 >
 > @ServiceProvider:
->    - 每个服务接口必须通过此注解来指定服务信息
+>    - 建议每个服务接口通过此注解来指定服务信息, 如不希望业务代码对jupiter依赖也可以不使用此注解而手动去设置服务信息
 >        + group: 服务组别(选填, 默认组别为'Jupiter')
 >        + name: 服务名称(选填, 默认名称为接口全限定名称)
 
@@ -91,7 +94,7 @@
 >     }
 >
 > @ServiceProviderImpl:
->    - 每个服务实现必须通过此注解来指定服务版本信息
+>    - 建议每个服务实现通过此注解来指定服务版本信息, 如不希望业务代码对jupiter依赖也可以不使用此注解而手动去设置版本信息
 >        + version: 服务版本号(选填, 默认版本号为'1.0.0')
 
 3. 启动注册中心:
@@ -118,7 +121,7 @@
 >     <dependency>
 >         <groupId>org.jupiter-rpc</groupId>
 >         <artifactId>jupiter-registry-zookeeper</artifactId>
->         <version>1.2.1</version>
+>         <version>${jupiter.version}</version>
 >     </dependency>
 
 4. 启动服务提供(Server):
