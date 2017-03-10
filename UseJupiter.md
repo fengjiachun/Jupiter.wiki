@@ -6,7 +6,7 @@
 
 ####Maven依赖:
     <properties>
-        <jupiter.version>1.2.2</jupiter.version>
+        <jupiter.version>[最新版本](http://search.maven.org/#search%7Cga%7C1%7Corg.jupiter-rpc)</jupiter.version>
     </properties>
 
     <dependency>
