@@ -4,9 +4,11 @@
 + JDK1.7或更高版本
 + 依赖管理工具: Maven3.x版本
 
+[最新版本](http://search.maven.org/#search%7Cga%7C1%7Corg.jupiter-rpc)
+
 ####Maven依赖:
     <properties>
-        <jupiter.version>[最新版本](http://search.maven.org/#search%7Cga%7C1%7Corg.jupiter-rpc)</jupiter.version>
+        <jupiter.version>1.2.2</jupiter.version>
     </properties>
 
     <dependency>
