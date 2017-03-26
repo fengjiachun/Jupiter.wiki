@@ -1,7 +1,7 @@
-##概述
+## 概述
 Jupiter是一款性能非常不错的, 轻量级的分布式服务框架
 
-##功能
+## 功能
 - 支持同步阻塞调用, 异步Future, Callback方式调用
 - 支持单播和广播
 - 支持泛化调用
@@ -18,7 +18,7 @@ Jupiter是一款性能非常不错的, 轻量级的分布式服务框架
 - [飞行中调试-flightexec](https://github.com/fengjiachun/Jupiter/wiki/Flightexec) 
 - 支持通过spring配置方式集成
 
-##用户指南
+## 用户指南
 - 基本介绍
     + [架构概述](https://github.com/fengjiachun/Jupiter/wiki/Architecture)
     + [模块简介](https://github.com/fengjiachun/Jupiter/wiki/Module)
