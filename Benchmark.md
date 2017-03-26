@@ -1,12 +1,12 @@
-######性能报告(client, server各一台4核心机器):
+###### 性能报告(client, server各一台4核心机器):
 - 小数据包(不带业务)同步阻塞调用tps: 11w+ (同步阻塞调用单个客户端发送请求能力不足以将服务端压到极限)
 - 小数据包(不带业务)Future方式调用tps: 17w+ (比同步阻塞调用tps高是因为阻塞调用导致瓶颈在客户端, 如果有多台机器作为客户端测试理论上也可以达到这个值)
 
-######测试代码
+###### 测试代码
 - [BenchmarkClient](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/java/org/jupiter/benchmark/tcp/BenchmarkClient.java)
 - [BenchmarkServer](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/java/org/jupiter/benchmark/tcp/BenchmarkServer.java)
 
-######测试机器:
+###### 测试机器:
     ------------------------------------------------------------------
       server端(一台机器)
            cpu型号: Intel(R) Xeon(R) CPU           X3430  @ 2.40GHz
@@ -20,7 +20,7 @@
     ------------------------------------------------------------------
  ------------------------------------------------------------------------------------------------------
 
-######一些测试数据:
+###### 一些测试数据:
 
 2016-1-28的最新一次测试结果(小数据包6400w+次调用[Future方式, 64个client线程, 每80个request阻塞一次批量获取结果]):
 
