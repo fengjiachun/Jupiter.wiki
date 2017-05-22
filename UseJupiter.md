@@ -170,58 +170,10 @@
 >     }
 
 #### 结合Spring使用示例:
-1. [Server端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-provider.xml):
->
->     <!-- netty的网络层实现(建议单例) -->
->     <bean id="nettyTcpAcceptor" class="org.jupiter.transport.netty.JNettyTcpAcceptor">
->         <constructor-arg index="0" value="18090" />
->     </bean>
->
->     <!-- jupiter server(建议单例) -->
->     <bean id="jupiterServer" class="org.jupiter.rpc.DefaultServer">
->         <property name="acceptor" ref="nettyTcpAcceptor" />
->     </bean>
->
->     <bean id="server" class="org.jupiter.spring.support.JupiterSpringServer">
->         <property name="server" ref="jupiterServer" />
->         <!-- 注册中心地址, 逗号分隔 -->
->         <property name="registryServerAddresses" value="127.0.0.1:20001" />
->     </bean>
->
->     <!-- provider -->
->     <bean id="serviceTest" class="org.jupiter.example.ServiceTestImpl" />
->     <bean class="org.jupiter.spring.support.JupiterSpringProviderBean">
->         <property name="server" ref="server" />
->         <property name="providerImpl" ref="serviceTest" />
->     </bean>
+1. [Server端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-provider.xml)
 
-2. [Client端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-consumer.xml):
->
->     <!-- netty的网络层实现(建议单例) -->
->     <bean id="nettyTcpConnector" class="org.jupiter.transport.netty.JNettyTcpConnector" />
->
->     <!-- jupiter client(建议单例) -->
->     <bean id="jupiterClient" class="org.jupiter.rpc.DefaultClient">
->         <property name="connector" ref="nettyTcpConnector" />
->     </bean>
->
->     <bean id="client" class="org.jupiter.spring.support.JupiterSpringClient">
->         <property name="client" ref="jupiterClient" />
->         <!-- 注册中心地址, 逗号分隔 -->
->         <property name="registryServerAddresses" value="127.0.0.1:20001" />
->     </bean>
->
->     <!-- consumer -->
->     <bean id="serviceTest" class="org.jupiter.spring.support.JupiterSpringConsumerBean">
->         <property name="client" ref="client" />
->         <property name="interfaceClass" value="org.jupiter.example.ServiceTest" />
->
->         <!-- 以下都选项可不填 -->
->
->         <!-- 服务版本号, 通常在接口不兼容时版本号才需要升级 -->
->         <property name="version" value="1.0.0" />
->         <property name="serializerType" value="proto_stuff" />
->     </bean>
+2. [Client端配置](https://github.com/fengjiachun/Jupiter/blob/master/jupiter-example/src/main/resources/spring-consumer.xml)
+
 [Server/Client代码示例](https://github.com/fengjiachun/Jupiter/tree/master/jupiter-example/src/main/java/org/jupiter/example/spring)
 
 #### [更多示例代码](https://github.com/fengjiachun/Jupiter/tree/master/jupiter-example/src/main/java/org/jupiter/example)
