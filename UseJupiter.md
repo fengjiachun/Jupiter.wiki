@@ -10,7 +10,7 @@
 
 ```xml
 <properties>
-    <jupiter.version>1.2.7</jupiter.version>
+    <jupiter.version>1.2.8</jupiter.version>
 </properties>
 
 <dependency>
