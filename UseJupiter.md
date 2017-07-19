@@ -132,9 +132,10 @@ public class HelloJupiterRegistryServer {
 默认注册中心只建议在测试环境使用, 线上建议使用zookeeper实现
 
 // 设置使用zookeeper作为注册中心
-SystemPropertyUtil.setProperty("jupiter.registry.impl", "zookeeper");
+JServer server = new DefaultServer(RegistryService.RegisterType.ZOOKEEPER)
+JClient client = new DefaultClient(RegistryService.RegisterType.ZOOKEEPER)
 
-在server和client中配置jupiter-registry-zookeeper依赖即可(jupiter-all包含jupiter-registry-zookeeper), 无需其他改动
+在server和client中配置jupiter-registry-zookeeper依赖(jupiter-all包含jupiter-registry-zookeeper)
 
 <dependency>
     <groupId>org.jupiter-rpc</groupId>
