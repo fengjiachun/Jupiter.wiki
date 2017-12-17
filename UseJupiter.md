@@ -9,10 +9,6 @@
 #### Maven依赖:
 
 ```xml
-<properties>
-    <jupiter.version>1.2.8</jupiter.version>
-</properties>
-
 <dependency>
    <groupId>org.jupiter-rpc</groupId>
    <artifactId>jupiter-rpc</artifactId>
