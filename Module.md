@@ -1,5 +1,7 @@
 - **jupiter-common** `公共代码库`
 - **jupiter-example** `使用代码示例`
+- **jupiter-extension**  `扩展`
+    + **jupiter-extionsion-tracing** `tracing扩展`
 - **jupiter-flightexec** `飞行中调试`
 - **jupiter-monitor** `监控模块`
 - **jupiter-registry** `服务注册/发现`
